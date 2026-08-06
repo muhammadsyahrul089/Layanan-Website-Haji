@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Standar Pelayanan</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f0ea;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background: linear-gradient(to right, #ffffff, #f2e6d9);
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    color: #5a2d0c;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.hero-text p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #555;
+}
+
+.hero img {
+    width: 300px;
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    flex: 1;
+    min-width: 300px;
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TITLE CARD */
+.card h2 {
+    background: #7b4a1e;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* LIST */
+ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/* STEP */
+.step {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.num {
+    background: #d4a373;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* INFO */
+.info {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.box {
+    flex: 1;
+    min-width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.box h3 {
+    background: #7b4a1e;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #7b4a1e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin: 20px 40px;
+    padding: 10px 20px;
+    background: #7b4a1e;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #a66b2e;
+}
+</style>
+
+</head>
+
+<body>
+    <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>STANDAR<br>PELAYANAN</h1>
+        <p>Permohonan Penggabungan Mahrom dan Pendamping Lansia</p>
+        <p>Kami berkomitmen memberikan pelayanan cepat, transparan, dan profesional.</p>
+    </div>
+
+    <!-- GANTI GAMBAR INI DENGAN FILE KAMU -->
+    <img src="file_000000001c008211b55e1fe98e207ddb" alt="Ka'bah">
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+    <div class="grid">
+
+        <!-- PERSYARATAN -->
+        <div class="card">
+            <h2>1. PERSYARATAN</h2>
+
+            <h4>Penggabungan Mahrom</h4>
+            <ul>
+                <li>Surat permohonan ke Kemenag</li>
+                <li>Bukti pelunasan haji</li>
+                <li>KTP & KK</li>
+                <li>Dokumen hubungan keluarga</li>
+            </ul>
+
+            <h4>Pendamping Lansia</h4>
+            <ul>
+                <li>Surat permohonan</li>
+                <li>Bukti pelunasan</li>
+                <li>KTP & KK</li>
+                <li>Dokumen keluarga</li>
+            </ul>
+        </div>
+
+        <!-- PROSEDUR -->
+        <div class="card">
+            <h2>2. PROSEDUR</h2>
+
+            <div class="step"><div class="num">1</div>Datang ke kantor Kemenag</div>
+            <div class="step"><div class="num">2</div>Pemeriksaan berkas</div>
+            <div class="step"><div class="num">3</div>Verifikasi dokumen</div>
+            <div class="step"><div class="num">4</div>Diproses petugas</div>
+            <div class="step"><div class="num">5</div>Surat diterbitkan</div>
+
+        </div>
+
+    </div>
+
+    <!-- INFO -->
+    <div class="info">
+
+        <div class="box">
+            <h3>WAKTU</h3>
+            <p><b>1 Hari Kerja</b></p>
+        </div>
+
+        <div class="box">
+            <h3>BIAYA</h3>
+            <p><b>GRATIS</b></p>
+        </div>
+
+        <div class="box">
+            <h3>PENGADUAN</h3>
+            <p>SIKAP</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © Kementerian Haji
+</footer>
+
+</body>
+</html>
